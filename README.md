@@ -20,3 +20,7 @@ Open `index.html` in any browser. No build step, no dependencies. Every photogra
 ## Sections
 
 Hero with 3D tilt · marquee · draggable collection rail · animated statistics · story · live configurator · guest voices · visit form · bag drawer with checkout state.
+
+## Edition II
+
+The second edition adds a compare studio for viewing up to three pieces side by side, a quick view with previous and next browsing, swipe and arrow-key navigation and tap-to-zoom photography, a saved pieces drawer fed by the heart on each card, and a recently viewed rail. The collection gains live search and sorting by price or name, the bag, saved pieces and recent views persist on the same device between visits, and the bag takes a hand-written gift note and a preferred delivery date. The configurator total can be shown in Indian rupees, US dollars, euros or pounds at an indicative rate, a scroll progress bar and back-to-top button keep long pages oriented, the navigation highlights the section in view, and keyboard shortcuts focus search with the slash key and open the bag with the B key.
